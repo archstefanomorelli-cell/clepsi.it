@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Letture di studio · Clepsi</title>
+    <link>https://clepsi.it/letture-di-studio</link>
+    <description>Un libro, un'intervista, una ricerca sulla professione, letti con una domanda: come lavora davvero uno studio di architettura o di ingegneria, e quanto gli rende? Ogni due settimane, il mercoledì.</description>
+    <language>it-IT</language>
+    <atom:link href="https://clepsi.it/letture-di-studio/rss.xml" rel="self" type="application/rss+xml" />
+
+  </channel>
+</rss>
