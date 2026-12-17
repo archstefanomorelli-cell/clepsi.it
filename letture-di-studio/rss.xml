@@ -6,6 +6,14 @@
     <description>Un libro, un'intervista, una ricerca sulla professione, letti con una domanda: come lavora davvero uno studio di architettura o di ingegneria, e quanto gli rende? Ogni due settimane, il mercoledì.</description>
     <language>it-IT</language>
     <atom:link href="https://clepsi.it/letture-di-studio/rss.xml" rel="self" type="application/rss+xml" />
-
+    <lastBuildDate>Thu, 17 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Lo studio è un'impresa, anche se non ci piace dirlo.</title>
+      <link>https://clepsi.it/letture-di-studio/lo-studio-e-un-impresa</link>
+      <guid isPermaLink="true">https://clepsi.it/letture-di-studio/lo-studio-e-un-impresa</guid>
+      <pubDate>Thu, 17 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Dal libro di Manzoni, Caporarello e Saviozzi a oggi: cosa è cambiato in quindici anni, e la domanda più semplice che uno studio può farsi.</description>
+      <category>Dal libro</category>
+    </item>
   </channel>
 </rss>
