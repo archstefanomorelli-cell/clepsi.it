@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["CM5T5HTR8P.it.clepsi.app"],
+        "components": [
+          { "/": "/installa", "?": { "invito": "?*" } },
+          { "/": "/installa.html", "?": { "invito": "?*" } }
+        ]
+      }
+    ]
+  }
+}
